@@ -29,9 +29,9 @@ Updated daily by a GitHub Action in this repository.
 <!-- live:start -->
 | Repository | Latest release | Published |
 |---|---|---|
-| [dtwinuz/bitg](https://github.com/dtwinuz/bitg) | [v0.7.0](https://github.com/dtwinuz/bitg/releases/tag/v0.7.0) | 2026-12-29 |
+| [dtwinuz/bitg](https://github.com/dtwinuz/bitg) | [v0.7.3](https://github.com/dtwinuz/bitg/releases/tag/v0.7.3) | 2026-12-29 |
 
-Public merged pull requests: **2** · Pull requests reviewed: **39**
+Public merged pull requests: **2** · Pull requests reviewed: **43**
 <!-- live:end -->
 
 ---
